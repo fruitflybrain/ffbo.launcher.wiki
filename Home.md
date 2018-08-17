@@ -18,14 +18,14 @@ This wiki provides further documentation on installation, setup, and execution f
 ### NVIDIA Runtime Setup
 - Ubuntu
   -  Script: `sh scripts/nvidia-setup-ubuntu.sh`
-  -  [Guide](https://github.com/jonmarty/ffbo.compose/wiki/NVIDIA-Runtime-Setup-for-Ubuntu)
+  -  [Guide](https://github.com/fruitflybrain/ffbo.launcher/wiki/NVIDIA-Runtime-Setup-for-Ubuntu)
 - Mac ([NVIDIA Runtime](https://github.com/NVIDIA/nvidia-container-runtime) has no support for MacOS)
 <!--- - Windows ([NVIDIA Runtime](https://github.com/NVIDIA/nvidia-container-runtime) has no support for Windows) -->
 
 ### Execution
 -  Local
-   -  [Single Computer](https://github.com/jonmarty/ffbo.compose/wiki/Execution-on-a-Single-Local-Computer)
-   -  [Multiple Computers](https://github.com/jonmarty/ffbo.compose/wiki/Execution-on-Multiple-Local-Computers)
+   -  [Single Computer](https://github.com/fruitflybrain/ffbo.launcher/wiki/Execution-on-a-Single-Local-Computer)
+   -  [Multiple Computers](https://github.com/fruitflybrain/ffbo.launcher/wiki/Execution-on-Multiple-Local-Computers)
 -  AWS
    -  [Single Computer]()
    -  [Multiple Computer]()
