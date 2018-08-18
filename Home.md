@@ -24,8 +24,8 @@ This wiki provides further documentation on installation, setup, and execution f
 
 ### Launching Services
 -  Local
-   -  [Running All Services on a Single Machine](https://github.com/fruitflybrain/ffbo.launcher/wiki/Execution-on-a-Single-Local-Computer)
-   -  [Running Services on Multiple Machines](https://github.com/fruitflybrain/ffbo.launcher/wiki/Execution-on-Multiple-Local-Computers)
+   -  [Running All Services on a Single Machine](https://github.com/fruitflybrain/ffbo.launcher/wiki/Running-All-Services-on-a-Single-Machine)
+   -  [Running Services on Multiple Machines](https://github.com/fruitflybrain/ffbo.launcher/wiki/Running-Services-on-Multiple-Machines)
 -  Amazon Web Services (Using Amazon Machine Images)
-   -  [Running All Services on a Single EC2 Instance]()
-   -  [Running Services on Multiple EC2 Instances]()
+   -  [Running All Services on a Single EC2 Instance](https://github.com/fruitflybrain/ffbo.launcher/wiki/Running-All-Services-on-a-Single-Amazon-Web-Service-EC2-Instance)
+   -  [Running Services on Multiple EC2 Instances](https://github.com/fruitflybrain/ffbo.launcher/wiki/Running-Services-on-Multiple-EC2-Instances)
