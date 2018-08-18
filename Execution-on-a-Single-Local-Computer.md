@@ -41,10 +41,7 @@ __NOTE__ There must be a running instance of ffbo.processor for all other compon
 See [Basic Usage](https://github.com/fruitflybrain/ffbo.launcher#basic-usage) for more docker-compose commands.
 
 Once all services created, wait for 1 minute. Then, you can start using
-- NeuroNLP at: http://localhost:8081
-- NeuroGFX at: http://localhost:8082
-If you are not running services on your localhost, replace "localhost" with the IP of the machine that you are running the (ffbo.processor) service. The IP can be obtained Once all services created, wait for 1 minute. Then, you can start using
+- NeuroNLP at: http://*localhost*:8081
+- NeuroGFX at: http://*localhost*:8082
 
-NeuroNLP at: http://localhost:8081
-NeuroGFX at: http://localhost:8082
-If you are not running services on your localhost, replace "localhost" with the IP of the machine that you are running the (ffbo.processor) service. The IP can be obtained by `ifconfig`, or using `hostname -I` on Linux or `hostname` on Mac (if there is more than one space-delimited output, use the first one).
+If you are not running services on your localhost, replace *localhost* with the IP of the machine that you are running the (ffbo.processor) service. The IP can be obtained by `ifconfig`, or using `hostname -I` on Linux or `hostname` on Mac (if there is more than one space-delimited output, use the first one).
