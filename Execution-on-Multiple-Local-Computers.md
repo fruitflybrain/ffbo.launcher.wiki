@@ -1,10 +1,6 @@
 ### Configuration
 
-Navigate to the main directory of this repository on all computers. Enter the following command to extract the IP address of the machine you're running ffbo.processor on (if there is more than one space-delimited output, use the first one).
-
-```bash
-hostname -I
-```
+Navigate to the main directory of this repository on all computers. First, obtain the IP address of the machine that you will run FFBO processor. The IP address can be obtained by `ifconfig`, or using `hostname -I` on Linux or `hostname` on Mac (if there is more than one space-delimited output, use the first one).
 
 Enter the config.ini file. Configure the 'ip' option under the `SERVER` header with the IP address of the machine you will use to run ffbo.processor. Perform any other configurations according the comments inside the config.ini file. Make sure configurations are the same across all computers.
 
@@ -24,14 +20,24 @@ ports:
 
 Now, you're ready to run the components using Docker Compose.
 
-### Execution
+### Launching Services
 
 For each computer you are running on, start a subset of the services (components) using
 
 ```bash
-sudo docker-compose up [SERVICES...]
+docker-compose up [SERVICES...]
 ```
+
+For Linux users, `sudo` is required to use docker. If you do not want to use `sudo` when you use the docker command, create a Unix group called docker and add users to it, see [instructions](https://docs.docker.com/install/linux/linux-postinstall/).
 
 __NOTE__ There must be a running instance of ffbo.processor on your network for all other components to function.
 
 __NOTE__ You cannot have more than one instance of a component with the same config.ini on the same network.
+
+See [Basic Usage](https://github.com/fruitflybrain/ffbo.launcher#basic-usage) for more docker-compose commands.
+
+Once all services created, wait for 1 minute. Then, you can start using
+- NeuroNLP at: http://*processor-ip*:8081
+- NeuroGFX at: http://*processor-ip*:8082
+
+where *processor-ip* is the IP address you entered into the config.ini file.
