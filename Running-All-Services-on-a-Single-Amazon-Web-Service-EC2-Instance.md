@@ -12,7 +12,7 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#LaunchInstanceWizard
 In order to run both NeuroNLP and NeuroGFX, a compute accelerated instance is needed, for example, `p2.xlarge` instance. 
 
 By default, the FFBO service will run on port 8081 and 8082. Therefore, in the Security Group for the instance,
-you need to enable Custom TCP Rule for port 8081 and 8082. If you intend to change the port configuration when launching the services, this rule in the Security Group needs to be modified accordingly.
+**you need to enable Custom TCP Rule for port 8081 and 8082**. If you intend to change the port configuration when launching the services, this rule in the Security Group needs to be modified accordingly.
 
 ### Configuration
 
