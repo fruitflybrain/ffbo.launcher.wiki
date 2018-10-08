@@ -1,7 +1,7 @@
 ### Amazon Machine Image
 
 We provide an Amazon Machine Image (AMI) that is preloaded with all software and docker images needed to
-run both NeuroNLP and NeuroGFX. The AMI is currently only available in US-east-1 region, and its AMI-ID is:
+run both NeuroNLP and NeuroGFX. The AMI is currently only available in **US-east-1 region**, and its AMI-ID is:
    
    `ami-0d88b4a6dd3de61f8`
 
@@ -69,5 +69,7 @@ Once all services created, wait for 1 minute. Then, you can start using
 - NeuroGFX at: http://*aws-public-ip*:8082
 
 Replace *aws-public-ip* with the public IP address or the domain name of your EC2 instance.
+
+If you have problems launching these services, please see [troubleshooting](https://github.com/fruitflybrain/ffbo.launcher/wiki/Troubleshooting-For-Running-FFBO-on-Amazon-EC).
 
 
