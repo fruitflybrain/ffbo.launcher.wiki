@@ -3,11 +3,11 @@
 We provide an Amazon Machine Image (AMI) that is preloaded with all software and docker images needed to
 run both NeuroNLP and NeuroGFX. The AMI is currently only available in US-east-1 region, and its AMI-ID is:
    
-   `ami-0d88b4a6dd3de61f8`
+   `ami-0b2281724f769b5d8`
 
 You can also use the following link to directly launch an instance:
 
-https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#LaunchInstanceWizard:ami=ami-0d88b4a6dd3de61f8
+https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#LaunchInstanceWizard:ami=ami-0b2281724f769b5d8
 
 You can launch several instances using the AMI and run on them difference services. This is particularly useful, when there are different system requirements for different components. For example, the NeuroArch Component that hosts the NeuroArch database can be run on a storage optimized or memory optimized instance, while
 Neurokernel Component needs to be run on a compute accelerated instance that has CUDA enabled GPUs.
