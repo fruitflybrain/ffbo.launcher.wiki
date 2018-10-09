@@ -7,3 +7,5 @@
 3. **Q: I successfully launched NeuroNLP in the browser, but when querying, a message saying "NLP server not available", or "NeuroArch server not available".**\
   A: Please check in the log to see if all backend server is online (details are in the main README file). If any of the server is not on, please restart the service, in another terminal, by `docker-compose restart [SERVICE...]`.
 
+4. **Q: Nothing happened after I typed in the first query.**
+  A: Please wait for a few minutes for the first query to return a result. Subsequent queries should take only a few seconds.
