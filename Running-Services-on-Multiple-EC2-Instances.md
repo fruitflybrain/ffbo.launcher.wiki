@@ -1,7 +1,7 @@
 ### Amazon Machine Image
 
 We provide an Amazon Machine Image (AMI) that is preloaded with all software and docker images needed to
-run both NeuroNLP and NeuroGFX. The AMI is currently only available in US-east-1 region, and its AMI-ID is:
+run both NeuroNLP and NeuroGFX. **The AMI is currently only available in US-east-1 region** (if you prefer to work in another EC2 region, please copy the AMI to that region), and its AMI-ID is:
    
    `ami-0b2281724f769b5d8`
 
