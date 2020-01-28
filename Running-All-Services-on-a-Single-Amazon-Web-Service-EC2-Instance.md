@@ -9,7 +9,7 @@ You can also use the following link to directly launch an instance:
 
 https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#LaunchInstanceWizard:ami=ami-0b2281724f769b5d8
 
-In order to run both NeuroNLP and NeuroGFX, a compute accelerated instance is needed, for example, `p2.xlarge` instance. 
+In order to run both NeuroNLP and NeuroGFX, a compute accelerated instance is needed, for example, `p2.xlarge` instance. If you only want to use NeuroNLP, you can choose a memory optimized instance. For best database results, use one with a local SSD storage with (150-300GB), e.g., `r5d.2xlarge` instance.
 
 By default, the FFBO service will run on port 8081 and 8082. Therefore, in the Security Group for the instance,
 **you need to enable Custom TCP Rule for port 8081 and 8082**. If you intend to change the port configuration when launching the services, this rule in the Security Group needs to be modified accordingly.
@@ -20,6 +20,8 @@ Once you have launched an instance using the AMI, navigate to the ffbo.launcher 
 
 ```bash
 cd ffbo.launcher
+git pull
+git checkout (your desired branch)
 ```
 
 It is recommended that you use a tmux session to launch and monitor the services (for a quick guide on tmux, see this [link](https://gist.github.com/MohamedAlaa/2961058)):
