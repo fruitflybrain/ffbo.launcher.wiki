@@ -16,7 +16,9 @@ By default, the FFBO service will run on port 8081 and 8082. Therefore, in the S
 
 ### Configuration
 
-Once you have launched an instance using the AMI, navigate to the ffbo.launcher directory:
+Once you have launched an instance using the AMI, optionally, you can configure docker to use the local SSD storage, following [this page](https://github.com/fruitflybrain/ffbo.launcher/wiki/Configure-Docker-to-Use-Local-SSD-Storage-on-Amazon-EC2).
+
+Now, navigate to the ffbo.launcher directory:
 
 ```bash
 cd ffbo.launcher
